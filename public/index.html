@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mksglobal Consulting | Comptabilité, Marketing et E-Tech</title>
+  <meta name="description" content="Mksglobal Consulting accompagne les entreprises en comptabilité, marketing et solutions E-Tech.">
+  <meta name="theme-color" content="#06142e">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ENTÊTE : seule zone avec la photo en arrière-plan -->
+  <header class="masthead">
+    <div class="masthead__bg" aria-hidden="true"></div>
+    <div class="topbar">
+     <div class="topbar__in wrap">
+      <nav class="nav" id="nav" aria-label="Navigation principale">
+        <a href="#accueil">Accueil</a>
+        <a href="#apropos">À propos</a>
+        <a href="#services">Services</a>
+        <a href="#secteur">Secteur</a>
+
+        <div class="dd">
+          <a href="#ressources" class="dd__link">Ressources</a>
+          <button class="dd__btn" aria-label="Afficher le sous-menu Ressources" aria-expanded="false" aria-controls="dd-menu">
+            <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg>
+          </button>
+          <ul class="dd__menu" id="dd-menu">
+            <li><a href="#evenements">Événements</a></li>
+            <li><a href="#centre-ressources">Centre de ressources</a></li>
+            <li><a href="#carrieres">Carrières</a></li>
+          </ul>
+        </div>
+      </nav>
+
+      <div class="bell">
+        <button class="bell__btn" type="button" aria-label="Notifications, 2 non lues" aria-expanded="false" aria-controls="notif"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg><span class="bell__badge" aria-hidden="true">2</span></button>
+        <div class="notif" id="notif" hidden>
+          <p class="notif__title">Notifications</p>
+          <ul id="notif-list"></ul>
+        </div>
+      </div>
+
+      <button class="burger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+     </div>
+    </div>
+
+  </header>
+
+  <!-- IDENTITÉ : à cheval sur la limite basse de l'arrière-plan -->
+  <section class="identity wrap" id="accueil">
+    <div class="ring-slot"><a class="brand__ring" href="#accueil" draggable="false" aria-label="Logo Mksglobal Consulting, faites-le glisser pour le déplacer"><img src="assets/logo-round.png" alt="Logo Mksglobal Consulting" draggable="false"><span class="notif-dot" aria-hidden="true"></span></a></div>
+    <h1 class="brand__name">Mksglobal Consulting</h1>
+    <p class="identity__desc">Comptabilité, marketing et technologie pour faire grandir votre entreprise. Trois expertises, une seule équipe, un interlocuteur unique.</p>
+  </section>
+
+  <main>
+    <section class="pitch wrap">
+      <p>Mksglobal Consulting est un cabinet de conseil qui accompagne les entrepreneurs, les PME et les organisations dans leur croissance. Grâce à la technologie, au marketing et à la comptabilité, nous leur offrons un interlocuteur unique pour moderniser leurs activités et atteindre leurs objectifs.</p>
+    </section>
+
+    <section class="block wrap services" id="services">
+      <h2 class="services__title">Nos services</h2>
+      <div class="tabs" role="tablist" aria-label="Nos services">
+      <button class="tab" role="tab" id="tab-compta" aria-selected="true" aria-controls="panel-compta" tabindex="0"><svg class="tab__ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="5" width="30" height="38" rx="4"/><rect x="14" y="10" width="20" height="9" rx="1.5"/><path d="M15 26h2M23 26h2M31 26h2M15 32h2M23 32h2M31 32h2M15 38h2M23 38h2"/></svg><span>Comptabilité</span></button>
+      <button class="tab" role="tab" id="tab-marketing" aria-selected="false" aria-controls="panel-marketing" tabindex="-1"><svg class="tab__ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 20v8a3 3 0 0 0 3 3h5l16 9V8l-16 9h-5a3 3 0 0 0-3 3Z"/><path d="M15 31l3 11h5l-3-9"/><path d="M38 18a8 8 0 0 1 0 12"/></svg><span>Marketing</span></button>
+      <button class="tab" role="tab" id="tab-etech" aria-selected="false" aria-controls="panel-etech" tabindex="-1"><svg class="tab__ico" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="8" width="38" height="25" rx="3"/><path d="M17 41h14M24 33v8"/><path d="M19 16l-5 4.5 5 4.5M29 16l5 4.5-5 4.5"/></svg><span>E-Tech</span></button>
+      </div>
+
+    <div class="panel" id="panel-compta" role="tabpanel" aria-labelledby="tab-compta">
+      <div class="rail">
+        <button class="rail__btn" type="button" data-dir="-1" aria-label="Prestations précédentes"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+        <ul class="rail__track" aria-label="Prestations Comptabilité">
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-compta-1"><span>Externalisation comptable</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-compta-1"><div><p>Prise en charge de tout ou partie des activités comptables de l’entreprise.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-compta-2"><span>Déclarations DSF</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-compta-2"><div><p>Préparation et accompagnement dans l’établissement des déclarations de synthèse fiscale (DSF).</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-compta-3"><span>Audit comptable</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-compta-3"><div><p>Vérification, analyse et contrôle des informations comptables afin d’assurer leur fiabilité.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-compta-4"><span>Création d’entreprise</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-compta-4"><div><p>Accompagnement dans les démarches de création et de formalisation d’une société à responsabilité limitée.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-compta-5"><span>Mise en place comptable</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-compta-5"><div><p>Organisation et structuration du système comptable de l’entreprise.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-compta-6"><span>Élaboration de plans comptables adaptés</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-compta-6"><div><p>Création ou adaptation d’un plan comptable en fonction des activités et des besoins de l’entreprise.</p></div></div>
+            </li>
+        </ul>
+        <button class="rail__btn" type="button" data-dir="1" aria-label="Prestations suivantes"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-marketing" role="tabpanel" aria-labelledby="tab-marketing" hidden>
+      <div class="rail">
+        <button class="rail__btn" type="button" data-dir="-1" aria-label="Prestations précédentes"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+        <ul class="rail__track" aria-label="Prestations Marketing">
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-marketing-1"><span>Stratégie marketing</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-marketing-1"><div><p>Élaboration de stratégies marketing adaptées aux objectifs, au marché et à la clientèle de l’entreprise.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-marketing-2"><span>Études de marché</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-marketing-2"><div><p>Analyse du marché, des besoins des consommateurs, de la concurrence et des opportunités commerciales.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-marketing-3"><span>Marketing digital</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-marketing-3"><div><p>Mise en place de stratégies de communication et de promotion sur les canaux numériques.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-marketing-4"><span>Branding &amp; identité visuelle</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-marketing-4"><div><p>Création et développement de l’identité de marque, notamment le logo, les couleurs, les éléments graphiques et l’univers visuel.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-marketing-5"><span>Gestion des réseaux sociaux</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-marketing-5"><div><p>Animation, gestion et développement de la présence de l’entreprise sur les réseaux sociaux.</p></div></div>
+            </li>
+        </ul>
+        <button class="rail__btn" type="button" data-dir="1" aria-label="Prestations suivantes"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+
+    <div class="panel" id="panel-etech" role="tabpanel" aria-labelledby="tab-etech" hidden>
+      <div class="rail">
+        <button class="rail__btn" type="button" data-dir="-1" aria-label="Prestations précédentes"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.5 4l-6 6 6 6"/></svg></button>
+        <ul class="rail__track" aria-label="Prestations E-Tech">
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-etech-1"><span>Développement de logiciels métier</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-etech-1"><div><p>Conception et mise en place de logiciels adaptés aux besoins spécifiques et aux activités de l’entreprise.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-etech-2"><span>Création de sites web</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-etech-2"><div><p>Conception de sites web professionnels pour renforcer la présence en ligne et présenter les activités de l’entreprise.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-etech-3"><span>Développement d’applications mobiles</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-etech-3"><div><p>Création d’applications mobiles adaptées aux besoins des entreprises et de leurs clients.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-etech-4"><span>Sécurité des systèmes informatiques (IT)</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-etech-4"><div><p>Protection des systèmes, des données et des infrastructures informatiques.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-etech-5"><span>Maintenance et support informatique</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-etech-5"><div><p>Assistance technique, entretien des équipements et résolution des problèmes informatiques.</p></div></div>
+            </li>
+            <li class="chip">
+              <button class="chip__head" type="button" aria-expanded="false" aria-controls="d-etech-6"><span>Transformation digitale</span><span class="chip__arrow"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7.5l6 6 6-6"/></svg></span></button>
+              <div class="chip__body" id="d-etech-6"><div><p>Accompagnement dans l’intégration des technologies numériques pour optimiser les processus et moderniser les activités.</p></div></div>
+            </li>
+        </ul>
+        <button class="rail__btn" type="button" data-dir="1" aria-label="Prestations suivantes"><svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7.5 4l6 6-6 6"/></svg></button>
+      </div>
+    </div>
+    </section>
+    <section class="block wrap" id="apropos">
+      <div class="sec-head">
+        <h2 class="sec-title">À propos de Mksglobal Consulting</h2>
+        <p class="sec-sub">Un seul cabinet pour gérer, communiquer et se digitaliser</p>
+      </div>
+      <div class="about">
+        <img class="about__img" src="assets/background.jpg" alt="Le studio de production de Mksglobal Consulting" loading="lazy">
+        <div class="about__txt">
+          <h3>Notre mission</h3>
+          <p>Aider les entrepreneurs, les PME et les organisations à mieux gérer leurs comptes, à se faire connaître et à s’équiper en outils numériques, grâce à une offre qui réunit comptabilité, marketing et technologie.</p>
+          <h3>Notre vision</h3>
+          <p>Devenir le partenaire de référence des entreprises qui veulent grandir avec des chiffres fiables, une image forte et des outils adaptés. Notre studio intégré nous permet aussi de produire vos contenus photo et vidéo sur place.</p>
+          <h3>Nos valeurs</h3>
+          <ul class="values">
+            <li><strong>Proximité</strong><span>Une équipe à l’écoute, joignable à chaque étape de votre projet.</span></li>
+            <li><strong>Rigueur</strong><span>Des chiffres justes et des livrables soignés, dans les délais.</span></li>
+            <li><strong>Innovation</strong><span>Le numérique mis au service de vos objectifs, sans complexité inutile.</span></li>
+            <li><strong>Intégrité</strong><span>Transparence et confidentialité dans chacune de nos missions.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="secteur">
+      <div class="block wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Secteurs d’intervention</h2>
+        <p class="sec-sub">Nous accompagnons des organisations de toutes tailles</p>
+      </div>
+      <ul class="tags">
+        <li class="tag">Entrepreneurs</li>
+        <li class="tag">PME</li>
+        <li class="tag">Startups</li>
+        <li class="tag">ONG et associations</li>
+        <li class="tag">Écoles et universités</li>
+        <li class="tag">Administrations publiques</li>
+        <li class="tag">Commerce et distribution</li>
+        <li class="tag">Services professionnels</li>
+      </ul>
+      </div>
+    </section>
+
+    <section class="block wrap" id="evenements">
+      <span id="ressources"></span>
+      <div class="sec-head">
+        <h2 class="sec-title">Nos événements</h2>
+        <p class="sec-sub">Formations, webinaires, ateliers et conférences à venir</p>
+      </div>
+      <div class="tabs tabs--4" id="ev-tabs" role="tablist" aria-label="Types d’événements"></div>
+      <div class="ev-panel" id="ev-panel" aria-live="polite"></div>
+      <p class="note">Les nouveaux événements sont signalés par la cloche en haut de page. Une question ? <a href="#contact">Contactez-nous</a></p>
+    </section>
+
+    <section class="band" id="centre-ressources">
+      <div class="block wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Centre de ressources</h2>
+        <p class="sec-sub">Articles, guides pratiques, modèles et outils</p>
+      </div>
+      <div class="tabs tabs--3" id="res-tabs" role="tablist" aria-label="Catégories de ressources"></div>
+      <div class="ev-panel" id="res-panel" aria-live="polite"></div>
+      <p class="note">Les ressources payantes s’obtiennent après paiement : écrivez-nous pour recevoir votre code d’accès.</p>
+      </div>
+    </section>
+
+    <section class="block wrap" id="actualites">
+      <div class="sec-head">
+        <h2 class="sec-title">Actualités</h2>
+        <p class="sec-sub">Les avancées de Mksglobal Consulting, publiées au fil des jours</p>
+      </div>
+      <div id="news-list"></div>
+    </section>
+
+    <section class="band" id="carrieres">
+      <div class="block wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Carrières</h2>
+        <p class="sec-sub">Rejoignez une équipe qui accompagne la croissance des entreprises</p>
+      </div>
+      <ul class="cards">
+        <li class="card"><h3>Offres de stage</h3><p>Démarrez votre parcours et apprenez aux côtés de nos équipes.</p></li>
+        <li class="card"><h3>Offres d’emploi</h3><p>Des postes ouverts dans la comptabilité, le marketing et la technologie.</p></li>
+        <li class="card"><h3>Devenir intervenant</h3><p>Partagez votre expertise lors de nos formations et ateliers.</p></li>
+        <li class="card"><h3>Devenir partenaire</h3><p>Construisons ensemble des collaborations utiles à nos clients.</p></li>
+      </ul>
+      <p class="cta"><a class="btn btn--cta" href="#contact"><span>Rejoindre Mksglobal Consulting</span><i class="btn__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a></p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="block wrap">
+      <div class="sec-head">
+        <h2 class="sec-title">Contactez-nous</h2>
+        <p class="sec-sub">Parlons de votre projet</p>
+      </div>
+      <div class="contact">
+        <div class="contact__info">
+          <h3>Nos coordonnées</h3>
+          <dl class="coords">
+            <div><dt>Courriel</dt><dd><a href="mailto:mksglobalconsulting@gmail.com">mksglobalconsulting@gmail.com</a></dd></div>
+            <div><dt>Téléphone</dt><dd><a href="tel:+237692274316">+237 6 92 27 43 16</a><br><a href="tel:+237689200648">+237 6 89 20 06 48</a></dd></div>
+            <div><dt>Réseaux sociaux</dt><dd><div class="socials" data-socials></div></dd></div>
+          </dl>
+        </div>
+        <form class="form" id="form" novalidate>
+          <label>Nom complet<input type="text" name="nom" autocomplete="name" required></label>
+          <label>Adresse e-mail<input type="email" name="email" autocomplete="email" required></label>
+          <label>Sujet
+            <select name="service">
+              <option>Comptabilité</option><option>Marketing</option><option>E-Tech</option>
+              <option>Plusieurs services</option><option>Événements</option><option>Ressources</option><option>Carrières</option>
+            </select>
+          </label>
+          <label>Votre message<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn btn--cta" type="submit"><span>Envoyer ma demande</span><i class="btn__ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg></i></button>
+          <p class="form__msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__grid">
+      <div class="footer__brand">
+        <img src="assets/logo-round.png" alt="" width="56" height="56">
+        <div>
+          <strong>Mksglobal Consulting</strong>
+          <p>Cabinet de conseil en comptabilité, marketing et solutions digitales, au service des entrepreneurs, des PME et des organisations.</p>
+        </div>
+      </div>
+      <nav aria-label="Liens rapides">
+        <h4>Liens rapides</h4>
+        <ul><li><a href="#accueil">Accueil</a></li><li><a href="#apropos">À propos</a></li><li><a href="#services">Services</a></li><li><a href="#secteur">Secteur</a></li><li><a href="#contact">Contact</a></li></ul>
+      </nav>
+      <nav aria-label="Ressources">
+        <h4>Ressources</h4>
+        <ul><li><a href="#evenements">Événements</a></li><li><a href="#centre-ressources">Centre de ressources</a></li><li><a href="#actualites">Actualités</a></li><li><a href="#carrieres">Carrières</a></li></ul>
+      </nav>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer__contact"><li><a href="mailto:mksglobalconsulting@gmail.com">mksglobalconsulting@gmail.com</a></li><li><a href="tel:+237692274316">+237 6 92 27 43 16</a></li><li><a href="tel:+237689200648">+237 6 89 20 06 48</a></li></ul>
+        <div class="socials socials--foot" data-socials></div>
+      </div>
+    </div>
+    <div class="wrap footer__copy">© <span id="year">2026</span> Mksglobal Consulting. Tous droits réservés.</div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/content.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
