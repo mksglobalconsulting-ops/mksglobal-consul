@@ -7,7 +7,7 @@ import path from 'node:path';
 import seed from './seed.js';
 
 const STORE_PATH = 'data/store.json';
-const useBlob = !!process.env.BLOB_READ_WRITE_TOKEN;
+const useBlob = !!(process.env.BLOB_READ_WRITE_TOKEN || process.env.BLOB_STORE_ID);
 const onVercel = !!process.env.VERCEL;
 const LOCAL = process.env.MKS_LOCAL_DIR || '/tmp/mks-local';
 
